@@ -1,0 +1,46 @@
+package org.cloudburstmc.protocol.bedrock.packet;
+
+import it.unimi.dsi.fastutil.objects.ObjectArrayList;
+import lombok.Data;
+import lombok.EqualsAndHashCode;
+import lombok.ToString;
+import org.cloudburstmc.protocol.bedrock.data.inventory.CreativeItemData;
+import org.cloudburstmc.protocol.bedrock.data.inventory.CreativeItemGroup;
+import org.cloudburstmc.protocol.bedrock.data.inventory.ItemData;
+import org.cloudburstmc.protocol.common.PacketSignal;
+
+import java.util.List;
+
+
+
+
+
+
+
+@Data
+@EqualsAndHashCode(doNotUseGetters = true)
+@ToString(doNotUseGetters = true)
+public class CreativeContentPacket implements BedrockPacket {
+    private final List<CreativeItemGroup> groups = new ObjectArrayList<>();
+    private final List<CreativeItemData> contents = new ObjectArrayList<>();
+
+    @Override
+    public PacketSignal handle(BedrockPacketHandler handler) {
+        return handler.handle(this);
+    }
+
+    @Override
+    public BedrockPacketType getPacketType() {
+        return BedrockPacketType.CREATIVE_CONTENT;
+    }
+
+    @Override
+    public CreativeContentPacket clone() {
+        try {
+            return (CreativeContentPacket) super.clone();
+        } catch (CloneNotSupportedException e) {
+            throw new AssertionError(e);
+        }
+    }
+}
+

@@ -1,0 +1,79 @@
+{
+  "exactProfiles": [
+    800,
+    818,
+    819,
+    827,
+    844,
+    859,
+    898,
+    924,
+    944,
+    975,
+    1001,
+    2168,
+    2169
+  ],
+  "compatibilityZones": [
+    {
+      "minProtocol": 800,
+      "maxProtocol": 817,
+      "profileVersion": 800,
+      "profileName": "bridge-800-to-818"
+    },
+    {
+      "minProtocol": 820,
+      "maxProtocol": 826,
+      "profileVersion": 819,
+      "profileName": "bridge-819-to-827"
+    },
+    {
+      "minProtocol": 828,
+      "maxProtocol": 843,
+      "profileVersion": 827,
+      "profileName": "bridge-827-to-844"
+    },
+    {
+      "minProtocol": 845,
+      "maxProtocol": 858,
+      "profileVersion": 844,
+      "profileName": "bridge-844-to-859"
+    },
+    {
+      "minProtocol": 860,
+      "maxProtocol": 897,
+      "profileVersion": 859,
+      "profileName": "bridge-859-to-898"
+    },
+    {
+      "minProtocol": 899,
+      "maxProtocol": 923,
+      "profileVersion": 898,
+      "profileName": "bridge-898-to-924"
+    },
+    {
+      "minProtocol": 925,
+      "maxProtocol": 943,
+      "profileVersion": 924,
+      "profileName": "bridge-924-to-944"
+    },
+    {
+      "minProtocol": 945,
+      "maxProtocol": 974,
+      "profileVersion": 944,
+      "profileName": "bridge-944-to-975"
+    },
+    {
+      "minProtocol": 976,
+      "maxProtocol": 1000,
+      "profileVersion": 975,
+      "profileName": "bridge-975-to-1001"
+    },
+    {
+      "minProtocol": 1002,
+      "maxProtocol": 2167,
+      "profileVersion": 1001,
+      "profileName": "bridge-1001-to-2168"
+    }
+  ]
+}

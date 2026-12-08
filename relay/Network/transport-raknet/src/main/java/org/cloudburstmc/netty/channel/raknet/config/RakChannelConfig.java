@@ -1,0 +1,58 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+package org.cloudburstmc.netty.channel.raknet.config;
+
+import io.netty.channel.ChannelConfig;
+
+public interface RakChannelConfig extends ChannelConfig {
+
+    long getGuid();
+
+    RakChannelConfig setGuid(long guid);
+
+    int getMtu();
+
+    RakChannelConfig setMtu(int mtu);
+
+    int getProtocolVersion();
+
+    RakChannelConfig setProtocolVersion(int protocolVersion);
+
+    int getOrderingChannels();
+
+    RakChannelConfig setOrderingChannels(int orderingChannels);
+
+    RakChannelMetrics getMetrics();
+
+    RakChannelConfig setMetrics(RakChannelMetrics metrics);
+
+    long getSessionTimeout();
+
+    RakChannelConfig setSessionTimeout(long timeout);
+
+    boolean isAutoFlush();
+
+    void setAutoFlush(boolean enable);
+
+    int getFlushInterval();
+
+    void setFlushInterval(int intervalMillis);
+
+    void setMaxQueuedBytes(int maxQueuedBytes);
+
+    int getMaxQueuedBytes();
+}
